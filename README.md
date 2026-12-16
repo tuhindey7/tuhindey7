@@ -1,3 +1,5 @@
+![Tuhin Dey — Machine Learning & Artificial Intelligence · Computer Vision, Deep Learning and Intelligent Systems](assets/tuhin-dey-banner.png)
+
 ## Tuhin Dey
 
 **Engineering Student | Machine Learning & AI** | Computer Vision • Deep Learning • Intelligent Systems | Building and deploying practical AI solutions.
