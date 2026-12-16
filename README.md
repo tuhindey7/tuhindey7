@@ -1,4 +1,6 @@
-## Hi there 👋
+## Tuhin Dey
+
+**Engineering Student | Machine Learning & AI** | Computer Vision • Deep Learning • Intelligent Systems | Building and deploying practical AI solutions.
 
 <!--
 **tuhindey7/tuhindey7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
