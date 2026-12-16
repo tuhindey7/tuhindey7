@@ -22,6 +22,10 @@
 | **Development Tools** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Git &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="22" height="22" align="center" alt="" />&nbsp;GitHub &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="22" height="22" align="center" alt="" />&nbsp;VS&nbsp;Code |
 | **Embedded Systems** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Arduino &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/radio.svg" width="22" height="22" align="center" alt="" />&nbsp;IoT |
 
+## Featured Project
+
+**[RoadGuard AI](https://github.com/tuhindey7/RoadGuard_AI)** detects potholes, speed-breakers and unpaved roads in dashcam footage using YOLO11, OpenCV and ONNX Runtime. It highlights hazards within a configurable lane region.
+
 <!--
 **tuhindey7/tuhindey7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
