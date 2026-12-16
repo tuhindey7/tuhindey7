@@ -26,6 +26,11 @@
 
 **[RoadGuard AI](https://github.com/tuhindey7/RoadGuard_AI)** detects potholes, speed-breakers and unpaved roads in dashcam footage using YOLO11, OpenCV and ONNX Runtime. It highlights hazards within a configurable lane region.
 
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-092344?style=for-the-badge)](https://www.linkedin.com/in/tuhin-dey-7ab109319/) [![Email Tuhin Dey at tuhindey575@gmail.com](https://img.shields.io/badge/Gmail-092344?style=for-the-badge&logo=gmail&logoColor=76E6F6)](mailto:tuhindey575@gmail.com)
+<!-- Resume button reserved here. Add the approved resume link when available. -->
+
 <!--
 **tuhindey7/tuhindey7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
