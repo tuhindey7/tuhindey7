@@ -24,7 +24,7 @@
 
 ## Featured Project
 
-**[RoadGuard AI](https://github.com/tuhindey7/RoadGuard_AI)** detects potholes, speed-breakers and unpaved roads in dashcam footage using YOLO11, OpenCV and ONNX Runtime. It highlights hazards within a configurable lane region.
+**[RoadGuard AI](https://github.com/tuhindey7/RoadGuard_AI)** uses YOLO11, OpenCV and ONNX Runtime to detect potholes, speed-breakers and unpaved roads in dashcam footage. [Try the Streamlit demo](https://roadguard-adas.streamlit.app/) to see which hazards fall inside a selected lane region.
 
 ## Connect with Me
 
