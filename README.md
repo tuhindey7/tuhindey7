@@ -10,6 +10,18 @@
 - Building computer vision and deep learning applications.
 - Exploring intelligent automation and predictive modelling.
 
+## Technical Skills
+
+| Category | Technologies |
+| --- | --- |
+| **Programming** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Python &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="22" height="22" align="center" alt="" />&nbsp;C &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" width="22" height="22" align="center" alt="" />&nbsp;MATLAB |
+| **Machine Learning** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Scikit-learn &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="22" height="22" align="center" alt="" />&nbsp;PyTorch |
+| **Computer Vision** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="22" height="22" align="center" alt="" />&nbsp;OpenCV &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/yolo.svg" width="22" height="22" align="center" alt="" />&nbsp;YOLO &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/onnx.svg" width="22" height="22" align="center" alt="" />&nbsp;ONNX&nbsp;Runtime |
+| **Data Science** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="22" height="22" align="center" alt="" />&nbsp;NumPy &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Pandas &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Matplotlib &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/plotly/plotly-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Plotly |
+| **Deployment** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Streamlit |
+| **Development Tools** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Git &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="22" height="22" align="center" alt="" />&nbsp;GitHub &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="22" height="22" align="center" alt="" />&nbsp;VS&nbsp;Code |
+| **Embedded Systems** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" width="22" height="22" align="center" alt="" />&nbsp;Arduino &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/radio.svg" width="22" height="22" align="center" alt="" />&nbsp;IoT |
+
 <!--
 **tuhindey7/tuhindey7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
