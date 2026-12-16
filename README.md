@@ -4,6 +4,12 @@
 
 **Engineering Student | Machine Learning & AI** | Computer Vision • Deep Learning • Intelligent Systems | Building and deploying practical AI solutions.
 
+## About Me
+
+- Engineering student passionate about Machine Learning and AI.
+- Building computer vision and deep learning applications.
+- Exploring intelligent automation and predictive modelling.
+
 <!--
 **tuhindey7/tuhindey7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
