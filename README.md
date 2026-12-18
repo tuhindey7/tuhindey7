@@ -24,7 +24,14 @@
 
 ## Featured Project
 
-**[RoadGuard AI](https://github.com/tuhindey7/RoadGuard_AI)** uses YOLO11, OpenCV and ONNX Runtime to detect potholes, speed-breakers and unpaved roads in dashcam footage. [Try the Streamlit demo](https://roadguard-adas.streamlit.app/) to see which hazards fall inside a selected lane region.
+### [RoadGuard AI](https://github.com/tuhindey7/RoadGuard_AI) · Road hazard detection
+
+I fine-tuned YOLO11s to detect potholes, speed-breakers and unpaved roads in dashcam footage. I deployed the model with ONNX Runtime and built a Streamlit dashboard for reviewing annotated video.
+
+- **Detection quality** · 83.1% mAP@50 across three classes on 401 test images.
+- **Local inference** · 29.5 FPS on a GTX 1650, a 6.4× speedup over CPU prediction.
+
+[**Try the live demo**](https://roadguard-adas.streamlit.app/) · [Explore the code and results](https://github.com/tuhindey7/RoadGuard_AI#model-results)
 
 ## Connect with Me
 
